@@ -35,6 +35,7 @@ upstream/ds4/    plain full clone of upstream (gitignored). Read-only.
 | `sf-ds4-1flash` | DeepSeek V4.1 Flash   | `DS4_SHAPE_FLASH41` | 8002 | 8910 | `~/.sf/ds4-1flash` | `/tmp/sf-ds4-1flash.lock` | yes | none | `Chida82/sf-ds4-1flash` |
 | `sf-glm5-3flash`| GLM 5.3 Flash         | `DS4_SHAPE_GLM53`   | 8003 | 8911 | `~/.sf/glm5-3flash`| `/tmp/sf-glm5-3flash.lock`| yes | MTP  | `Chida82/sf-glm5-3flash` |
 | `sf-q3-8flash`  | Qwen3.8 Flash Next    | `DS4_SHAPE_QWEN4_EXP` (+`QWEN4_MINI` for tests) | 8004 | 8912 | `~/.sf/q3-8flash` | `/tmp/sf-q3-8flash.lock` | yes | MTP | `Chida82/sf-q3-8flash` |
+| `sf-q4-35b`     | Qwen4-35B-A3B         | `DS4_SHAPE_QWEN4_35B` (+`QWEN4_MINI` for tests) | 8005 | 8913 | `~/.sf/q4-35b` | `/tmp/sf-q4-35b.lock` | yes (no 35B projector published yet) | MTP | `Chida82/sf-q4-35b` |
 
 `sfctl port` is the port of the child's on-demand launchd service (`sfctl/` in
 the child, `sfctl/README.md`); `Port` stays the binaries' default.

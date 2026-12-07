@@ -16,6 +16,7 @@ merge`, so fixes and speedups from ds4 keep flowing in.
 | `sf-ds4-1flash`  | DeepSeek V4.1 Flash | `sf-ds4-1flash`  | 8002 | none |
 | `sf-glm5-3flash` | GLM 5.3 Flash       | `sf-glm5-3flash` | 8003 | built-in MTP |
 | `sf-q3-8flash`   | Qwen3.8 Flash Next  | `sf-q3-8flash`   | 8004 | built-in MTP |
+| `sf-q4-35b`      | Qwen4-35B-A3B       | `sf-q4-35b`      | 8005 | built-in MTP |
 
 Each child is a separate repository. **This** repository is the orchestrator:
 rules, procedures, tools, and a read-only mirror of upstream. No inference
